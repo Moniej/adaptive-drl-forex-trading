@@ -1,0 +1,2 @@
+agent,final_balance,total_profit,total_trades,winning_trades,losing_trades,win_rate,total_return,max_drawdown,profit_factor
+ppo,10000.0,0.0,0,0,0,0.0,0.0,0.0,0.0

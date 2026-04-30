@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+venv/
+
+results/models/
+results/plots/
+results/metrics/
+
+*.pt
+
+# ❌ DO NOT ignore datasets
+# *.csv   <-- remove this line

@@ -1,0 +1,2 @@
+agent,final_balance,total_profit,total_trades,winning_trades,losing_trades,win_rate,total_return,max_drawdown,profit_factor
+dqn,9991.7,-8.299999999999272,1,0,1,0.0,-0.0008299999999999273,-0.0011696958790713323,0.0

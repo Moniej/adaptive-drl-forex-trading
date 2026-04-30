@@ -1,0 +1,2 @@
+agent,final_balance,total_profit,total_trades,winning_trades,losing_trades,win_rate,total_return,max_drawdown,profit_factor
+baseline,9921.000000000015,-78.99999999998545,1,0,1,0.0,-0.007899999999998545,-0.007899999999998545,0.0
